@@ -128,6 +128,8 @@ Python模块位于`src/arbor`，Go／C++内核位于`native`，实验差异由`c
 
 相关开源实现：[SPRING第三方复现](https://github.com/LXINY-111/blockchain-spring)。
 
+[SwiftShard复现材料](reproductions/swiftshard/README.zh-CN.md)：作者源码、原生移植、运行配置，以及动态版本和历史预热静态版本的结果记录。
+
 ## 作者与引用
 
 **朱嘉诚／Jiacheng Zhu**（第一作者）、**黄杰／Jie Huang**（通讯作者）。

@@ -16,6 +16,8 @@ The [upstream project](https://github.com/HuangLab-SYSU/block-emulator#3-publish
 
 **SPRING (third-party reproduction):** [LXINY-111/blockchain-spring](https://github.com/LXINY-111/blockchain-spring).
 
+**SwiftShard:** [Author implementation (TAB)](https://github.com/qucheng-ustc/TAB), pinned to commit `25ac5a9be3ff94ad1c15845dd3a759fb93b8c86b`. [Our reproduction materials](../reproductions/swiftshard/) include dynamic native-port and historical-warmup static configurations, with separate execution records.
+
 ## Data source
 
 [XBlock-ETH](https://github.com/tczpl/XBlock-ETH) provides the Block Transaction collection. [Official download directory](https://xblock.pro/xblock-eth.html) · [Paper-period archive](https://zhengpeilin.com/download.php?file=18750000to18999999_BlockTransaction.zip).

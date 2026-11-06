@@ -128,6 +128,8 @@ Arbor uses the MIT license and preserves [BlockEmulator and dependency notices](
 
 Related open-source implementation: [SPRING — third-party reproduction](https://github.com/LXINY-111/blockchain-spring).
 
+[SwiftShard reproduction materials](reproductions/swiftshard/): author source, native port snapshots, configurations and execution records for dynamic and historical-warmup static variants.
+
 ## Authors and citation
 
 **Jiacheng Zhu** (朱嘉诚, first author) and **Jie Huang** (黄杰, corresponding author).
