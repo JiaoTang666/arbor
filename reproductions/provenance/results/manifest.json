@@ -1,0 +1,19 @@
+{
+  "reference_environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5"
+  },
+  "sha256": {
+    "configs/datasets/provenance.json": "c5d27d427036d9e44d8458a8b32a0385a95243a318aaa3e3c64ab59371dfe7df",
+    "models/fusion.json": "feb9fa7ba9c8f63a1e0de9dfd25e3260f7b6f00aba48734a2d687a89034370b9",
+    "reproductions/provenance/results/daily.json": "1821d56177c866c28d043ffd1a7ca5b1eec0b77fcd6dcebfb97324926fb3c23a",
+    "reproductions/provenance/results/hourly.json": "1b969cb04128434a49119d5f746bf81cb8cc6e3d7a0aa3dc63137c654bd2de39",
+    "reproductions/provenance/results/quintiles.csv": "0af5b91a6465e8ae6e2e339844e3a0e40cadd1f571b06e3f782d2bb658f7f0bf",
+    "reproductions/provenance/results/summary.csv": "e32de720042c32ecdeb406910c050ebf4fc0dce955817333b9063ff87d365808",
+    "reproductions/provenance/results/windows.csv": "29aef39e81bb1eed7e68872b3cd23178fffd02a5f8cd7f945e8442f944364da4",
+    "reproductions/provenance/scripts/compare.py": "c3c6de41ecf63200b4258e113665e52622d2f24cd85973bce818ad9422d24083",
+    "reproductions/provenance/scripts/evaluate.py": "cb228c44fa49caf15ffa539ad275c27af421a69d83187547d8cf56684e741157",
+    "reproductions/provenance/scripts/prepare.py": "e9c01e709988648d56e1a0084df7dbfaf3ec8e77b47dc8a4880ad71ed560f4ea",
+    "reproductions/provenance/scripts/verify.py": "0de63281ed6282608fffa9feffb27064e90b66a9c78a9e5dfd1ef86a87460da8"
+  }
+}

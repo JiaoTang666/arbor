@@ -1,6 +1,10 @@
-# Arbor
+# ArborShard
 
-**Temporal and source-aware account placement for sharded blockchains.**
+**ArborShard: Reasoning over first-admission provenance for account allocation in sharded blockchains**
+
+[Reproduction guide](docs/reproduction.md) · [Provenance evaluation](reproductions/provenance/) · [Data and windows](docs/datasets.md)
+
+The Python package and CLI retain the name `arbor`.
 
 Arbor combines a temporal account graph, an entry forest and incremental admission to keep interacting accounts together while distributing their associated demand. It includes Arbor, Monoxide and dynamic CLPA, a native PBFT execution engine, frozen models and one CLI for the complete experiment workflow.
 
@@ -132,7 +136,9 @@ Related open-source implementation: [SPRING — third-party reproduction](https:
 
 ## Authors and citation
 
-**Jiacheng Zhu** (朱嘉诚, first author) and **Jie Huang** (黄杰, corresponding author).
+Paper authors: Jiacheng Zhu, Yimeng Tao, Lei Zhang and Jie Huang (corresponding author).
+
+Software authors: Jiacheng Zhu and Jie Huang.
 
 Zhejiang University of Science and Technology (浙江科技大学).
 

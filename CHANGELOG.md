@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.0
+
+- Add replay and comparison scripts for six independent Ethereum traces, 24 hourly validation windows and three daily sensitivity checks.
+- Publish baseline repetitions, cross-period results, dataset boundaries and a table reproduction guide.
+- Document the relationship between the Arbor CLI and the ArborShard manuscript. The allocation algorithms and trained models are unchanged.
+
 ## 0.4.0
 
 - Pin native build artifacts per run and preserve their identity during resume.

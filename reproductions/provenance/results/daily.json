@@ -1,0 +1,417 @@
+[
+  {
+    "history": 2,
+    "block": 20000000,
+    "offset": 0,
+    "hours": 24,
+    "startUTC": "2024-06-01T22:36:47+00:00",
+    "raw": 3388710,
+    "firstExcludedBlock": 20021485,
+    "sha256ThroughBoundary": "efcafe259c01c4bee7456b06cc10bad2610efaa64da39c0dcd35af2fb196fddc",
+    "inputDigest": "d48dd83722c85c831be900e1a661c8f11f32a4231dcdc63b4f4579f4bb233b76",
+    "counts": [
+      335717,
+      350499,
+      371526
+    ],
+    "accounts": 498814,
+    "allOut": 82829,
+    "resolvedOut": 61930,
+    "attributed": 215670.0,
+    "unresolved": 61780.0,
+    "main": {
+      "positive": 12782,
+      "matchedPositive": 12535,
+      "matchedZero": 114360,
+      "strata": 440,
+      "outbound": {
+        "positiveMean": 0.9727961707219784,
+        "zeroMean": 0.0735910396743524,
+        "difference": 0.899205131047626,
+        "ci": [
+          0.5076791514660437,
+          1.5262334118496013
+        ],
+        "positiveActive": 0.1347427203829278,
+        "zeroActive": 0.03220458894830222
+      },
+      "shares": {
+        "positiveMean": 3.7328679696848823,
+        "zeroMean": 1.036952565094191,
+        "difference": 2.695915404590691,
+        "ci": [
+          1.294391308449946,
+          4.608604768498872
+        ],
+        "positiveActive": 0.24347826086956523,
+        "zeroActive": 0.06433291128810387
+      },
+      "multiHopSends": {
+        "positiveMean": 0.17255684084563222,
+        "zeroMean": 0.00737460751317692,
+        "difference": 0.1651822333324553,
+        "ci": [
+          0.07544862163052364,
+          0.3006082259067976
+        ],
+        "positiveActive": 0.028958915037893898,
+        "zeroActive": 0.0028483224163790084
+      }
+    },
+    "trim": {
+      "positive": 10860,
+      "matchedPositive": 10858,
+      "matchedZero": 111589,
+      "strata": 249,
+      "outbound": {
+        "positiveMean": 0.21873273162645054,
+        "zeroMean": 0.05062793795184604,
+        "difference": 0.16810479367460449,
+        "ci": [
+          0.11560277663995736,
+          0.24479318215410525
+        ],
+        "positiveActive": 0.09320316817093387,
+        "zeroActive": 0.026417807583673486
+      },
+      "shares": {
+        "positiveMean": 0.7369220850985448,
+        "zeroMean": 0.14702949492501494,
+        "difference": 0.5898925901735298,
+        "ci": [
+          0.43265912513945787,
+          0.8152515084009306
+        ],
+        "positiveActive": 0.18631423834960398,
+        "zeroActive": 0.0529732082409003
+      },
+      "multiHopSends": {
+        "positiveMean": 0.04844354393074231,
+        "zeroMean": 0.006022575122167455,
+        "difference": 0.04242096880857485,
+        "ci": [
+          0.009422534435130187,
+          0.10800671360383776
+        ],
+        "positiveActive": 0.011143857063916006,
+        "zeroActive": 0.0020386244264477137
+      }
+    },
+    "age": {
+      "positive": 12782,
+      "matchedPositive": 12483,
+      "matchedZero": 52562,
+      "strata": 420,
+      "outbound": {
+        "positiveMean": 0.6662661219258191,
+        "zeroMean": 0.047644593939711224,
+        "difference": 0.6186215279861079,
+        "ci": [
+          0.4477507019168062,
+          0.8219587517780643
+        ],
+        "positiveActive": 0.13258030922053993,
+        "zeroActive": 0.028173894504302265
+      },
+      "shares": {
+        "positiveMean": 2.4473684210526314,
+        "zeroMean": 0.16112333438338347,
+        "difference": 2.2862450866692483,
+        "ci": [
+          1.6723468976163252,
+          3.0623631818361656
+        ],
+        "positiveActive": 0.2412080429383962,
+        "zeroActive": 0.05875701199866312
+      },
+      "multiHopSends": {
+        "positiveMean": 0.11695906432748537,
+        "zeroMean": 0.0034256232120619874,
+        "difference": 0.11353344111542338,
+        "ci": [
+          0.06511189835983079,
+          0.1802180079199278
+        ],
+        "positiveActive": 0.027958022911159175,
+        "zeroActive": 0.0019646169621271373
+      }
+    }
+  },
+  {
+    "history": 2,
+    "block": 20250000,
+    "offset": 0,
+    "hours": 24,
+    "startUTC": "2024-07-06T20:57:11+00:00",
+    "raw": 3315563,
+    "firstExcludedBlock": 20271465,
+    "sha256ThroughBoundary": "eea6202149c038ffff7cacff590d17225a28b7a9973ffc70db3966881c10e7bd",
+    "inputDigest": "569bd66a0f3627f1a89b1c1d5270d85052fdf68ab31d4a2d246cc2ec12fad3d1",
+    "counts": [
+      333324,
+      384050,
+      392171
+    ],
+    "accounts": 561796,
+    "allOut": 77620,
+    "resolvedOut": 59359,
+    "attributed": 248784.5,
+    "unresolved": 62477.5,
+    "main": {
+      "positive": 9520,
+      "matchedPositive": 9275,
+      "matchedZero": 98634,
+      "strata": 448,
+      "outbound": {
+        "positiveMean": 1.4028032345013477,
+        "zeroMean": 0.151737954286834,
+        "difference": 1.2510652802145137,
+        "ci": [
+          0.8202879469259676,
+          1.7965303624075422
+        ],
+        "positiveActive": 0.1752021563342318,
+        "zeroActive": 0.03638399390305708
+      },
+      "shares": {
+        "positiveMean": 4.327654986522911,
+        "zeroMean": 0.5843909355810494,
+        "difference": 3.7432640509418613,
+        "ci": [
+          2.5477828689765456,
+          5.27496827288828
+        ],
+        "positiveActive": 0.2904582210242588,
+        "zeroActive": 0.0666449315357251
+      },
+      "multiHopSends": {
+        "positiveMean": 0.2517520215633423,
+        "zeroMean": 0.01353139773173149,
+        "difference": 0.2382206238316108,
+        "ci": [
+          0.15256146754757482,
+          0.3450490990846851
+        ],
+        "positiveActive": 0.042048517520215635,
+        "zeroActive": 0.004841546526833837
+      }
+    },
+    "trim": {
+      "positive": 7605,
+      "matchedPositive": 7604,
+      "matchedZero": 95519,
+      "strata": 234,
+      "outbound": {
+        "positiveMean": 0.27091004734350344,
+        "zeroMean": 0.050337937063490885,
+        "difference": 0.22057211028001253,
+        "ci": [
+          0.15808212820788323,
+          0.31818379753161924
+        ],
+        "positiveActive": 0.1140189374013677,
+        "zeroActive": 0.025707294288626874
+      },
+      "shares": {
+        "positiveMean": 0.7757759074171489,
+        "zeroMean": 0.15988859181207038,
+        "difference": 0.6158873156050785,
+        "ci": [
+          0.4889910545535341,
+          0.7690660669937037
+        ],
+        "positiveActive": 0.21225670699631774,
+        "zeroActive": 0.049432494065186544
+      },
+      "multiHopSends": {
+        "positiveMean": 0.06102051551814834,
+        "zeroMean": 0.006231153468044521,
+        "difference": 0.05478936205010382,
+        "ci": [
+          0.015079828316114695,
+          0.13815054748400588
+        ],
+        "positiveActive": 0.01459758022093635,
+        "zeroActive": 0.0024114303432930676
+      }
+    },
+    "age": {
+      "positive": 9520,
+      "matchedPositive": 9218,
+      "matchedZero": 44285,
+      "strata": 423,
+      "outbound": {
+        "positiveMean": 1.3038620091126059,
+        "zeroMean": 0.0592369631604948,
+        "difference": 1.2446250459521109,
+        "ci": [
+          0.8422766716625717,
+          1.7675383803647644
+        ],
+        "positiveActive": 0.17248860924278586,
+        "zeroActive": 0.02937067469947484
+      },
+      "shares": {
+        "positiveMean": 4.0585267954003035,
+        "zeroMean": 0.18135676431759984,
+        "difference": 3.877170031082704,
+        "ci": [
+          2.692985283781056,
+          5.397551200134923
+        ],
+        "positiveActive": 0.28769798220872206,
+        "zeroActive": 0.05766425710752587
+      },
+      "multiHopSends": {
+        "positiveMean": 0.2323714471685832,
+        "zeroMean": 0.005615497155768068,
+        "difference": 0.22675595001281515,
+        "ci": [
+          0.14452569172208538,
+          0.32804571441376984
+        ],
+        "positiveActive": 0.039596441744413104,
+        "zeroActive": 0.002625581130768116
+      }
+    }
+  },
+  {
+    "history": 3,
+    "block": 20250000,
+    "offset": 0,
+    "hours": 24,
+    "startUTC": "2024-07-06T20:57:11+00:00",
+    "raw": 4484424,
+    "firstExcludedBlock": 20278632,
+    "sha256ThroughBoundary": "f95f4e9b1e7d16561c47c886443c392e28daf02d39aabbaca4827ea8ecec4e28",
+    "inputDigest": "7db541c02b052c9004a9542f63c4bbd4b05789fcb4533d99034e448a2fd6022c",
+    "counts": [
+      333324,
+      384050,
+      392171,
+      397280
+    ],
+    "accounts": 833819,
+    "allOut": 76129,
+    "resolvedOut": 59494,
+    "attributed": 240712.5,
+    "unresolved": 54665.5,
+    "main": {
+      "positive": 20158,
+      "matchedPositive": 19786,
+      "matchedZero": 178356,
+      "strata": 825,
+      "outbound": {
+        "positiveMean": 0.5655513999797837,
+        "zeroMean": 0.051349318500551897,
+        "difference": 0.5142020814792317,
+        "ci": [
+          0.35417368854462955,
+          0.7518383300390848
+        ],
+        "positiveActive": 0.1177600323461033,
+        "zeroActive": 0.021157897157665053
+      },
+      "shares": {
+        "positiveMean": 2.9890073789548164,
+        "zeroMean": 0.17306109745691006,
+        "difference": 2.8159462814979066,
+        "ci": [
+          1.2660268175914784,
+          5.8417186723556185
+        ],
+        "positiveActive": 0.20226422723137572,
+        "zeroActive": 0.04007498042393751
+      },
+      "multiHopSends": {
+        "positiveMean": 0.08319013443849187,
+        "zeroMean": 0.007153778133113844,
+        "difference": 0.07603635630537803,
+        "ci": [
+          0.04833934246278393,
+          0.11272294633952831
+        ],
+        "positiveActive": 0.020570100070757102,
+        "zeroActive": 0.002640991186591058
+      }
+    },
+    "trim": {
+      "positive": 16914,
+      "matchedPositive": 16909,
+      "matchedZero": 173807,
+      "strata": 517,
+      "outbound": {
+        "positiveMean": 0.15376426754982553,
+        "zeroMean": 0.033424855567146375,
+        "difference": 0.12033941198267915,
+        "ci": [
+          0.09938834433101157,
+          0.14366841051229948
+        ],
+        "positiveActive": 0.08013483943462062,
+        "zeroActive": 0.016904881512154333
+      },
+      "shares": {
+        "positiveMean": 0.4615589331125436,
+        "zeroMean": 0.09368749427895684,
+        "difference": 0.36787143883358675,
+        "ci": [
+          0.31394117885233497,
+          0.42626501095075103
+        ],
+        "positiveActive": 0.14838251818558165,
+        "zeroActive": 0.03373837540814457
+      },
+      "multiHopSends": {
+        "positiveMean": 0.011177479448814242,
+        "zeroMean": 0.004165394864322609,
+        "difference": 0.007012084584491631,
+        "ci": [
+          0.0041914031270088685,
+          0.009969513445517707
+        ],
+        "positiveActive": 0.00686025193683837,
+        "zeroActive": 0.0016732876645430639
+      }
+    },
+    "age": {
+      "positive": 20158,
+      "matchedPositive": 19646,
+      "matchedZero": 87389,
+      "strata": 1064,
+      "outbound": {
+        "positiveMean": 0.5397027384709355,
+        "zeroMean": 0.03725418728937694,
+        "difference": 0.5024485511815586,
+        "ci": [
+          0.33939982298470617,
+          0.7476145926113588
+        ],
+        "positiveActive": 0.11585055482031965,
+        "zeroActive": 0.01820945805491747
+      },
+      "shares": {
+        "positiveMean": 2.904687977196376,
+        "zeroMean": 0.1054785521760093,
+        "difference": 2.7992094250203663,
+        "ci": [
+          1.2130895290194446,
+          5.6023083670161515
+        ],
+        "positiveActive": 0.19973531507686043,
+        "zeroActive": 0.036955592676819644
+      },
+      "multiHopSends": {
+        "positiveMean": 0.07935457599511352,
+        "zeroMean": 0.004624508654107859,
+        "difference": 0.07473006734100567,
+        "ci": [
+          0.046771465909572145,
+          0.1119493385995607
+        ],
+        "positiveActive": 0.019393260714649294,
+        "zeroActive": 0.0018876035380551307
+      }
+    }
+  }
+]

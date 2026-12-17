@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite this software release when using the Arbor artifact."
+message: "Cite this software for the implementation. See the README for the ArborShard manuscript."
 title: "Arbor: Temporal and source-aware account placement for sharded blockchains"
 type: software
 authors:
@@ -9,7 +9,7 @@ authors:
   - family-names: "Huang"
     given-names: "Jie"
     affiliation: "Zhejiang University of Science and Technology"
-version: 0.4.0
-date-released: 2026-10-29
+version: 0.5.0
+date-released: 2026-12-17
 license: MIT
 repository-code: "https://github.com/JiaoTang666/arbor"

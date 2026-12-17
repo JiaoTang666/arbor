@@ -1,0 +1,102 @@
+{
+  "2019": {
+    "archive": "7000000to7999999_BlockTransaction.zip",
+    "history": 5000000,
+    "evaluation": 1000000,
+    "input_sha256": "b7afcb5641723d03876e814fea91faa6e30629987129a34946fb5529c1df1ef7",
+    "boundaries": {
+      "1": {
+        "accepted_index": 1,
+        "global_raw_row": 1,
+        "source_file": "7000000to7999999_BlockTransaction.zip",
+        "source_row": 1,
+        "block": 7000000,
+        "timestamp": 1546466952,
+        "utc": "2019-01-02T22:09:12+00:00",
+        "transaction_hash": "0xaac4bf6458a0c5b7997abcfebe9d4a63e610d552aa9e5b3ddbeb20b7e26461c3"
+      },
+      "5000000": {
+        "accepted_index": 5000000,
+        "global_raw_row": 12199608,
+        "source_file": "7000000to7999999_BlockTransaction.zip",
+        "source_row": 12199608,
+        "block": 7124040,
+        "timestamp": 1548420512,
+        "utc": "2019-01-25T12:48:32+00:00",
+        "transaction_hash": "0x33cbe6dbb3fa32d57b326aa209ffd3660ec69431926aaef91ebf0917b1307e0a"
+      },
+      "5000001": {
+        "accepted_index": 5000001,
+        "global_raw_row": 12199609,
+        "source_file": "7000000to7999999_BlockTransaction.zip",
+        "source_row": 12199609,
+        "block": 7124040,
+        "timestamp": 1548420512,
+        "utc": "2019-01-25T12:48:32+00:00",
+        "transaction_hash": "0xaf61d2a50483cac8c28ba11f821948b79fd480c26a1043ef5804bec513865847"
+      },
+      "6000000": {
+        "accepted_index": 6000000,
+        "global_raw_row": 14556662,
+        "source_file": "7000000to7999999_BlockTransaction.zip",
+        "source_row": 14556662,
+        "block": 7146854,
+        "timestamp": 1548816828,
+        "utc": "2019-01-30T02:53:48+00:00",
+        "transaction_hash": "0x4d688209bfad05298e4f0a27f6ddc2194961e1581a18157918cb1515972446b3"
+      }
+    }
+  },
+  "2021": {
+    "archive": "12000000to12999999_BlockTransaction.zip",
+    "history": 5000000,
+    "evaluation": 1000000,
+    "input_sha256": "0f574d54ee477c79eaca23ef1d03d525fea3adcd28a7c59b87ab5aeaba7a16be",
+    "boundaries": {
+      "1": {
+        "accepted_index": 1,
+        "global_raw_row": 2,
+        "source_file": "12000000to12999999_BlockTransaction.zip",
+        "source_row": 2,
+        "block": 12000000,
+        "timestamp": 1615234816,
+        "utc": "2021-03-08T20:20:16+00:00",
+        "transaction_hash": "0xf7f845cec1bcc7fe8d67d3cc01ce48d13b74f6075c0c3674e8ba3f8ff87a7cdb"
+      },
+      "5000000": {
+        "accepted_index": 5000000,
+        "global_raw_row": 12741631,
+        "source_file": "12000000to12999999_BlockTransaction.zip",
+        "source_row": 12741631,
+        "block": 12063892,
+        "timestamp": 1616087173,
+        "utc": "2021-03-18T17:06:13+00:00",
+        "transaction_hash": "0xf1da6a25702119e73a399761b42d8707466413b70920cc2d033a9f4f76038e06"
+      },
+      "5000001": {
+        "accepted_index": 5000001,
+        "global_raw_row": 12741639,
+        "source_file": "12000000to12999999_BlockTransaction.zip",
+        "source_row": 12741639,
+        "block": 12063892,
+        "timestamp": 1616087173,
+        "utc": "2021-03-18T17:06:13+00:00",
+        "transaction_hash": "0x766d441a8cae882d028e672e5356ca5d9af3e9c3628617443fead34d1e4b0921"
+      },
+      "6000000": {
+        "accepted_index": 6000000,
+        "global_raw_row": 15298193,
+        "source_file": "12000000to12999999_BlockTransaction.zip",
+        "source_row": 15298193,
+        "block": 12076880,
+        "timestamp": 1616259484,
+        "utc": "2021-03-20T16:58:04+00:00",
+        "transaction_hash": "0x4f75e068695317a3aeeeff3a17dc04b686ae72ed45f48947b121cd1380b30f32"
+      }
+    }
+  },
+  "2024": {
+    "config": "configs/paper-source.json",
+    "runs": "reference/full_triplicate.csv"
+  }
+}

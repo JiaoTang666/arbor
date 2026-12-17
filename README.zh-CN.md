@@ -1,6 +1,10 @@
-# Arbor
+# ArborShard
 
-**面向分片区块链的时间与来源感知账户分配。**
+**ArborShard: Reasoning over first-admission provenance for account allocation in sharded blockchains**
+
+[实验复现指南](docs/reproduction.md) · [来源推理验证](reproductions/provenance/) · [数据集与时间窗口](docs/datasets.md)
+
+软件包和命令行保留原名 `arbor`。
 
 Arbor结合时间账户图、入口森林和增量接入，在关联账户共置的同时分散关联需求。仓库提供Arbor、Monoxide和动态CLPA，包含原生PBFT执行引擎、冻结模型，以及贯穿数据准备、训练、运行和分析的统一CLI。
 
@@ -132,7 +136,9 @@ Python模块位于`src/arbor`，Go／C++内核位于`native`，实验差异由`c
 
 ## 作者与引用
 
-**朱嘉诚／Jiacheng Zhu**（第一作者）、**黄杰／Jie Huang**（通讯作者）。
+论文作者：Jiacheng Zhu、Yimeng Tao、Lei Zhang、Jie Huang（通讯作者）。
+
+软件作者：朱嘉诚、黄杰。
 
 浙江科技大学／Zhejiang University of Science and Technology。
 

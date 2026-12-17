@@ -1,0 +1,79 @@
+[
+  {
+    "archive": "19250000to19499999_BlockTransaction.zip",
+    "start_block": 19250000,
+    "start_utc": "2024-02-17T20:38:35+00:00",
+    "hourly_offsets": [
+      0,
+      4,
+      8,
+      12
+    ],
+    "daily_history_days": []
+  },
+  {
+    "archive": "19500000to19749999_BlockTransaction.zip",
+    "start_block": 19500000,
+    "start_utc": "2024-03-23T21:34:59+00:00",
+    "hourly_offsets": [
+      0,
+      4,
+      8,
+      12
+    ],
+    "daily_history_days": []
+  },
+  {
+    "archive": "19750000to19999999_BlockTransaction.zip",
+    "start_block": 19750000,
+    "start_utc": "2024-04-27T23:39:35+00:00",
+    "hourly_offsets": [
+      0,
+      4,
+      8,
+      12
+    ],
+    "daily_history_days": []
+  },
+  {
+    "archive": "20000000to20249999_BlockTransaction.zip",
+    "start_block": 20000000,
+    "start_utc": "2024-06-01T22:36:47+00:00",
+    "hourly_offsets": [
+      0,
+      4,
+      8,
+      12
+    ],
+    "daily_history_days": [
+      2
+    ]
+  },
+  {
+    "archive": "20250000to20499999_BlockTransaction.zip",
+    "start_block": 20250000,
+    "start_utc": "2024-07-06T20:57:11+00:00",
+    "hourly_offsets": [
+      0,
+      4,
+      8,
+      12
+    ],
+    "daily_history_days": [
+      2,
+      3
+    ]
+  },
+  {
+    "archive": "20500000to20749999_BlockTransaction.zip",
+    "start_block": 20500000,
+    "start_utc": "2024-08-10T18:27:23+00:00",
+    "hourly_offsets": [
+      0,
+      4,
+      8,
+      12
+    ],
+    "daily_history_days": []
+  }
+]

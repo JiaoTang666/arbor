@@ -1,0 +1,12 @@
+{
+  "upstream": "https://github.com/LXINY-111/blockchain-spring",
+  "revision": "ca13451",
+  "implementation": "Third-party SPRING-style frozen policy on BlockEmulator",
+  "shards": 16,
+  "validators_per_shard": 4,
+  "scheduled_tps": 2000,
+  "completed_per_run": 979572,
+  "model_sha256": "1ffa27f978666dfea1ac32378c468bcfecd35d3098cbfaa9909e33bbe3697432",
+  "binary_sha256": "7987ba212371db50635e69e0e259f6ac535d2a52be6ba1b75af0a1c8047c756f",
+  "input_config": "configs/paper-source.json"
+}

@@ -1,6 +1,6 @@
 # Experiment recipes
 
-All recipes use the common engine and the same ordered input. Arbor is the publication name of the method labeled **Full** in reference records. Monoxide uses address-based placement and relay execution; dynamic CLPA includes epoch repartitioning and state transfer. Both baselines run on the common PBFT engine. See [implementation scope and original references](references.md).
+All recipes use the common engine and the same ordered input. ArborShard is labeled **Full** in reference records and **Arbor** in the CLI. Monoxide uses address-based placement and relay execution; dynamic CLPA includes epoch repartitioning and state transfer. Both baselines run on the common PBFT engine. See [implementation scope and original references](references.md).
 
 ## Default configuration
 
